@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacques OUSSA - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fade-in {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fade-in 0.8s ease-out;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #111827;
+            color: #f3f4f6;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-xl md:text-2xl font-bold text-white">
+                    Jacques <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">OUSSA</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 lg:space-x-8">
+                    <a href="#accueil" class="text-gray-300 hover:text-purple-400 transition-colors">Accueil</a>
+                    <a href="#competences" class="text-gray-300 hover:text-purple-400 transition-colors">Compétences</a>
+                    <a href="#certifications" class="text-gray-300 hover:text-purple-400 transition-colors">Certifications</a>
+                    <a href="#projets" class="text-gray-300 hover:text-purple-400 transition-colors">Projets</a>
+                    <a href="#contact" class="text-gray-300 hover:text-purple-400 transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#accueil" class="block px-3 py-2 text-gray-300 hover:bg-gray-700 rounded">Accueil</a>
+                <a href="#competences" class="block px-3 py-2 text-gray-300 hover:bg-gray-700 rounded">Compétences</a>
+                <a href="#certifications" class="block px-3 py-2 text-gray-300 hover:bg-gray-700 rounded">Certifications</a>
+                <a href="#projets" class="block px-3 py-2 text-gray-300 hover:bg-gray-700 rounded">Projets</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-300 hover:bg-gray-700 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="pt-24 md:pt-32 pb-16 md:pb-20 px-4 bg-gradient-to-br from-gray-900 via-purple-900/20 to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center animate-fade-in">
+                <!-- Photo de profil -->
+                <div class="mb-8">
+                    <img 
+                        src="https://i.imgur.com/dd64sHD.jpeg" 
+                        alt="Jacques OUSSA" 
+                        class="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto object-cover border-4 border-purple-500 shadow-lg shadow-purple-500/50"
+                    />
+                </div>
+
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 md:mb-6 px-4">
+                    Jacques OUSSA
+                    <br />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">Entrepreneur</span> & Expert Cybersécurité
+                </h1>
+                <p class="text-base md:text-xl text-gray-300 mb-6 md:mb-8 max-w-3xl mx-auto px-4">
+                    Entrepreneur passionné et étudiant spécialisé en sécurité informatique, réseaux et développement web.
+                    Certifié CCNA et maître de cérémonie professionnel.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4 mb-8 md:mb-12 px-4">
+                    <a href="#contact" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 md:px-8 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all transform hover:scale-105 shadow-lg shadow-purple-500/50">
+                        Me contacter
+                    </a>
+                    <a href="#projets" class="border-2 border-purple-500 text-purple-400 px-6 md:px-8 py-3 rounded-lg hover:bg-purple-500/10 transition-all">
+                        Voir mes projets
+                    </a>
+                </div>
+                <div class="flex justify-center gap-6">
+                    <a href="https://www.linkedin.com/in/jacques-oussa-a912b9342" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition-colors transform hover:scale-110">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://github.com/Jacquesstm25" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition-colors transform hover:scale-110">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="mailto:stmjacques@gmail.com" class="text-gray-400 hover:text-purple-400 transition-colors transform hover:scale-110">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center mt-8 md:mt-12">
+                <svg class="mx-auto text-gray-500 animate-bounce w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences Section -->
+    <section id="competences" class="py-16 md:py-20 px-4 bg-gray-800">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white">Mes Compétences</h2>
+            <p class="text-center text-gray-400 mb-8 md:mb-12 px-4">Un profil polyvalent alliant entrepreneuriat, technique et communication</p>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="p-6 border border-gray-700 rounded-xl hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4">
+                        <div class="p-3 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-lg">
+                            <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2 text-white">Entrepreneuriat</h3>
+                            <p class="text-sm md:text-base text-gray-400">Création et gestion de projets innovants, stratégie business</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 border border-gray-700 rounded-xl hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4">
+                        <div class="p-3 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-lg">
+                            <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2 text-white">Cybersécurité</h3>
+                            <p class="text-sm md:text-base text-gray-400">Analyse de vulnérabilités, tests d'intrusion, sécurisation des systèmes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 border border-gray-700 rounded-xl hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4">
+                        <div class="p-3 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-lg">
+                            <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2 text-white">Développement Web</h3>
+                            <p class="text-sm md:text-base text-gray-400">HTML, CSS, JavaScript, React, PHP, création d'applications web sécurisées</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 border border-gray-700 rounded-xl hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4">
+                        <div class="p-3 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-lg">
+                            <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2 text-white">Réseaux & Infrastructure</h3>
+                            <p class="text-sm md:text-base text-gray-400">Configuration réseau, routage, switching, protocoles TCP/IP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 border border-gray-700 rounded-xl hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4">
+                        <div class="p-3 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-lg">
+                            <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2 text-white">Maître de Cérémonie</h3>
+                            <p class="text-sm md:text-base text-gray-400">Animation d'événements, conférences, mariages, soirées professionnelles</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-16 md:py-20 px-4 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white">Certifications</h2>
+            <p class="text-center text-gray-400 mb-8 md:mb-12 px-4">Reconnaissances professionnelles de mes compétences</p>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 border border-gray-700">
+                    <svg class="w-12 h-12 text-purple-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                    <h3 class="text-xl md:text-2xl font-bold mb-2 text-white">CCNA</h3>
+                    <p class="text-purple-400 font-semibold mb-2">Cisco</p>
+                    <p class="text-sm md:text-base text-gray-400">Cisco Certified Network Associate</p>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 border border-gray-700">
+                    <svg class="w-12 h-12 text-purple-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                    <h3 class="text-xl md:text-2xl font-bold mb-2 text-white">TOEIC C1</h3>
+                    <p class="text-purple-400 font-semibold mb-2">ETS</p>
+                    <p class="text-sm md:text-base text-gray-400">Niveau avancé en anglais professionnel</p>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 border border-gray-700">
+                    <svg class="w-12 h-12 text-purple-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                    <h3 class="text-xl md:text-2xl font-bold mb-2 text-white">MS Office</h3>
+                    <p class="text-purple-400 font-semibold mb-2">Microsoft</p>
+                    <p class="text-sm md:text-base text-gray-400">Certification PowerPoint Expert</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets Section -->
+    <section id="projets" class="py-16 md:py-20 px-4 bg-gray-800">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white">Projets & Réalisations</h2>
+            <p class="text-center text-gray-400 mb-8 md:mb-12 px-4">Exemples de mon travail et de mon expertise</p>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="border border-gray-700 rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="h-32 md:h-40 bg-gradient-to-br from-purple-600 to-pink-600"></div>
+                    <div class="p-6">
+                        <span class="text-xs md:text-sm text-purple-400 font-semibold">Réseaux</span>
+                        <h3 class="text-lg md:text-xl font-bold mt-2 mb-3 text-white">Configuration réseau CCNA</h3>
+                        <p class="text-sm md:text-base text-gray-400">Déploiement d'architecture réseau complexe multi-sites</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-700 rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="h-32 md:h-40 bg-gradient-to-br from-purple-600 to-pink-600"></div>
+                    <div class="p-6">
+                        <span class="text-xs md:text-sm text-purple-400 font-semibold">MC</span>
+                        <h3 class="text-lg md:text-xl font-bold mt-2 mb-3 text-white">Animation conférence tech</h3>
+                        <p class="text-sm md:text-base text-gray-400">Maître de cérémonie pour événement technologique de 200+ personnes</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-700 rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="h-32 md:h-40 bg-gradient-to-br from-purple-600 to-pink-600"></div>
+                    <div class="p-6">
+                        <span class="text-xs md:text-sm text-purple-400 font-semibold">Cybersécurité</span>
+                        <h3 class="text-lg md:text-xl font-bold mt-2 mb-3 text-white">Tests d'intrusion</h3>
+                        <p class="text-sm md:text-base text-gray-400">Pentesting et rapport de vulnérabilités</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-20 px-4 bg-gradient-to-br from-gray-900 via-purple-900/20 to-gray-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white">Contactez-moi</h2>
+            <p class="text-center text-gray-400 mb-8 md:mb-12 px-4">Discutons de votre projet ou événement</p>
+            
+            <div class="bg-gray-800 rounded-xl shadow-lg border border-gray-700 p-6 md:p-8">
+                <div id="contact-form">
+                    <div class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-300">Nom</label>
+                                <input 
+                                    type="text"
+                                    id="nom"
+                                    class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 text-white"
+                                    placeholder="Votre nom"
+                                />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-300">Email</label>
+                                <input 
+                                    type="email"
+                                    id="email"
+                                    class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 text-white"
+                                    placeholder="votre@email.com"
+                                />
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Sujet</label>
+                            <input 
+                                type="text"
+                                id="sujet"
+                                class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 text-white"
+                                placeholder="Mission, événement, collaboration..."
+                            />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Message</label>
+                            <textarea 
+                                id="message"
+                                rows="5"
+                                class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 text-white resize-none"
+                                placeholder="Décrivez votre projet ou besoin..."
+                            ></textarea>
+                        </div>
+                        <button 
+                            onclick="submitForm()"
+                            class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all transform hover:scale-105 font-semibold shadow-lg shadow-purple-500/50"
+                        >
+                            Envoyer le message
+                        </button>
+                        <p class="text-center text-sm text-gray-400 mt-4">
+                            Ou écrivez-moi directement à <a href="mailto:stmjacques@gmail.com" class="text-purple-400 hover:text-purple-300">stmjacques@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+                <div id="success-message" class="hidden text-center py-12">
+                    <div class="text-green-400 text-6xl mb-4">✓</div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Message envoyé !</h3>
+                    <p class="text-gray-400">Je vous répondrai dans les plus brefs délais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-white py-8 px-4 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-gray-400 text-sm md:text-base">
+                © 2025 Jacques OUSSA. Entrepreneur & Expert en Cybersécurité.
+            </p>
+            <div class="flex justify-center gap-6 mt-4">
+                <a href="https://www.linkedin.com/in/jacques-oussa-a912b9342" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition-colors">LinkedIn</a>
+                <a href="https://github.com/Jacquesstm25" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition-colors">GitHub</a>
+                <a href="mailto:stmjacques@gmail.com" class="text-gray-400 hover:text-purple-400 transition-colors">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-gray-900', 'shadow-lg', 'shadow-purple-500/20');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('bg-gray-900', 'shadow-lg', 'shadow-purple-500/20');
+                navbar.classList.add('bg-transparent');
+            }
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Form submission
+        function submitForm() {
+            const nom = document.getElementById('nom').value;
+            const email = document.getElementById('email').value;
+            const sujet = document.getElementById('sujet').value;
+            const message = document.getElementById('message').value;
+
+            if (nom && email && sujet && message) {
+                document.getElementById('contact-form').classList.add('hidden');
+                document.getElementById('success-message').classList.remove('hidden');
+                
+                setTimeout(function() {
+                    document.getElementById('success-message').classList.add('hidden');
+                    document.getElementById('contact-form').classList.remove('hidden');
+                    document.getElementById('nom').value = '';
+                    document.getElementById('email').value = '';
+                    document.getElementById('sujet').value = '';
+                    document.getElementById('message').value = '';
+                }, 3000);
+            } else {
+                alert('Veuillez remplir tous les champs');
+            }
+        }
+    </script>
+</body>
+</html> to-pink-600"></div>
+                    <div class="p-6">
+                        <span class="text-xs md:text-sm text-purple-400 font-semibold">Entrepreneuriat</span>
+                        <h3 class="text-lg md:text-xl font-bold mt-2 mb-3 text-white">Startup Tech</h3>
+                        <p class="text-sm md:text-base text-gray-400">Création et lancement d'une solution innovante</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-700 rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="h-32 md:h-40 bg-gradient-to-br from-purple-600 to-pink-600"></div>
+                    <div class="p-6">
+                        <span class="text-xs md:text-sm text-purple-400 font-semibold">Cybersécurité</span>
+                        <h3 class="text-lg md:text-xl font-bold mt-2 mb-3 text-white">Audit de sécurité réseau</h3>
+                        <p class="text-sm md:text-base text-gray-400">Analyse complète de la sécurité d'une infrastructure d'entreprise</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-700 rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="h-32 md:h-40 bg-gradient-to-br from-purple-600 to-pink-600"></div>
+                    <div class="p-6">
+                        <span class="text-xs md:text-sm text-purple-400 font-semibold">Développement</span>
+                        <h3 class="text-lg md:text-xl font-bold mt-2 mb-3 text-white">Application web sécurisée</h3>
+                        <p class="text-sm md:text-base text-gray-400">Création d'une plateforme avec authentification et chiffrement</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-700 rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-500/20 transition-all duration-300 hover:-translate-y-1 bg-gray-900">
+                    <div class="h-32 md:h-40 bg-gradient-to-
